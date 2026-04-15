@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You 💙</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<audio id="bg-music" src="song.mp3" loop></audio>
+
+<!-- 💙 LOADING -->
+<div id="loading">
+  <img src="loading.gif" class="loading-gif">
+  <h1>Loading...</h1>
+</div>
+
+<!-- 🎁 ACCEPT -->
+<div id="accept" class="hidden">
+  <img src="accept.gif" class="loading-gif">
+
+  <h1>Hellooo poo, gandaa</h1>
+  <p>pls click accept🙏🙏.</p>
+
+  <button class="open-btn" onclick="startExperience()">
+    Accept 🤍
+  </button>
+</div>
+
+<!-- 💙 MAIN -->
+<div id="main" class="hidden">
+
+  <!-- 🌸 floating petals -->
+  <div class="petals"></div>
+
+  <!-- 💌 GIFT AREA -->
+  <div class="gift-container">
+
+    <!-- 💌 OPEN ENVELOPE BACKGROUND -->
+    <div class="envelope-bg"></div>
+
+    <!-- 📸 LEFT -->
+    <div class="side left">
+      <img src="pic1.jpg">
+      <img src="pic2.jpg">
+      <img src="pic3.jpg">
+      <img src="pic4.jpg">
+      <img src="pic5.jpg">
+    </div>
+
+    <!-- 💌 LETTER -->
+    <div class="letter" id="letter">
+
+      <img src="snoopy.gif" class="profile-pic">
+
+      <p id="typed-text">
+Congratulations, ms. Baybayin!!
+
+I would like to thank you for being with me this school year po. Thank you for the great bond we've shared, thank you for encouraging me to push myself to my limits, thank you sa pagpapakopya mo po sa akin ng assignments mo, thank you sa pagsama sa akin kahit gabi ko na ginagawa ang school works ko po NYAHAHAHAHAHHAHAH, thank you for being there when I needed someone the most, thank you kasi you always believed in me.
+
+I just want you to know that as long as I'm here, you'll always have a friend, kakampi, ka-call sa gabi (uy?, NYAHAHAHAHHAHAHHA), and someone who will always care for you.
+
+I hope you know that I'm always su suuu proud of youuu, gandaaa.
+
+I love youuu with all of me, bebii 🤍🤍
+</p>
+
+    </div>
+
+    <!-- 📸 RIGHT -->
+    <div class="side right">
+      <img src="pic6.jpg">
+      <img src="pic7.jpg">
+      <img src="pic8.jpg">
+      <img src="pic9.jpg">
+      <img src="pic10.jpg">
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
